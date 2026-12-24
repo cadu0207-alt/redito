@@ -1,7 +1,7 @@
 Redito no Mac: como instalar
 
 1) Instalar
-- Baixe o arquivo "Redito_Mac.dmg" pelo link que eu mandar e dê dois cliques nele.
+- Baixe o arquivo "Redito_Mac_1.1.0.dmg" pelo link e dê dois cliques nele.
 - Na janela que abrir, arraste o ícone vermelho "Redito" para a pasta "Aplicativos".
 - Pode fechar a janela e, no Finder, ejetar o "Redito" da barra lateral.
 
